@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Fiverr Conversation Extractor</title>
+  <style>
+    :root { --bg:#0f1720; --card:#16202c; --text:#e8eef4; --muted:#9aabbc; --accent:#1dbf73; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      background: linear-gradient(160deg, #0b1219 0%, #132033 50%, #0f1720 100%);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+    main { max-width: 720px; margin: 0 auto; padding: 48px 24px 80px; }
+    h1 { font-size: 1.85rem; margin: 0 0 8px; }
+    h2 { font-size: 1.15rem; margin: 32px 0 10px; color: var(--accent); }
+    p, li { color: var(--muted); }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 28px; }
+    .card {
+      background: var(--card);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin: 16px 0;
+    }
+    ul { padding-left: 1.2rem; }
+    a { color: var(--accent); }
+    strong { color: var(--text); }
+    code { font-size: 0.9em; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Fiverr Conversation Extractor · Version 2.1.0 · Last updated: August 5, 2026</p>
+
+    <div class="card">
+      <p>
+        This Chrome extension is a <strong>local organization and export tool</strong>.
+        It processes Fiverr-related conversation data <strong>only when you explicitly import it</strong>
+        (paste or file). It does <strong>not</strong> scrape your Fiverr inbox, does not run Live Mode,
+        and does not call Fiverr APIs in the background.
+      </p>
+      <p>
+        Local processing is still treated as user-data handling. Nothing is processed until you choose
+        an import or export action and confirm the disclosure dialog.
+      </p>
+    </div>
+
+    <h2>1. What data may be processed</h2>
+    <ul>
+      <li><strong>Personal communications</strong> — conversation text you paste or import</li>
+      <li><strong>Identifiers</strong> — usernames or emails that appear in imported content</li>
+      <li><strong>Website/content fragments</strong> — only content you supply, not live page scraping</li>
+      <li><strong>Financial amounts</strong> — only if present in text/files you import</li>
+      <li><strong>Attachment metadata</strong> — filenames/sizes if present in imports (files are not auto-downloaded)</li>
+    </ul>
+    <p>We do <strong>not</strong> collect Fiverr passwords, session cookies, CSRF tokens, or bearer tokens.</p>
+
+    <h2>2. How data enters the extension</h2>
+    <ul>
+      <li>Paste into the Import screen</li>
+      <li>File picker (JSON, Markdown, or text you select)</li>
+      <li>Optional one-time migration of older locally stored data already on your device</li>
+    </ul>
+    <p>Visiting fiverr.com does <strong>not</strong> send data into the extension.</p>
+
+    <h2>3. Why it is processed</h2>
+    <p>Solely to let you organize, search, and export your own imported archive on this device.</p>
+
+    <h2>4. Where it is stored</h2>
+    <p>In <code>chrome.storage.local</code> on your computer. We do not use <code>chrome.storage.sync</code> for conversation content.</p>
+
+    <h2>5. Whether it leaves the device</h2>
+    <p>
+      Imported content is <strong>not uploaded</strong> to our servers. There is no extension backend,
+      no analytics product, and no crash reporter that receives conversation bodies.
+      Data leaves the device only if <strong>you</strong> export a file and then share or upload that file yourself.
+    </p>
+
+    <h2>6. Data retention</h2>
+    <p>
+      By default, imported data remains until you delete it.
+      You may enable auto-delete after 7, 30, or 90 days in Privacy &amp; Data settings.
+    </p>
+
+    <h2>7. Data deletion</h2>
+    <p>
+      Use Privacy &amp; Data to delete imported conversations or all local extension data,
+      or uninstall the extension (which removes its local storage).
+      Exported files in Downloads remain until you delete them.
+    </p>
+
+    <h2>8. Browser permissions</h2>
+    <ul>
+      <li><strong>storage</strong> — local archive, consent, settings</li>
+      <li><strong>downloads</strong> — user-initiated exports only</li>
+      <li><strong>sidePanel</strong> — extension UI</li>
+    </ul>
+    <p>The extension does <strong>not</strong> request host access to fiverr.com, cookies, tabs, or scripting.</p>
+
+    <h2>9. External network access</h2>
+    <p>
+      Extension pages do not contact third-party analytics or APIs.
+      The packaged extension is designed for <strong>zero remote network destinations</strong> during normal use
+      (open, import, view, export).
+    </p>
+
+    <h2>10. User consent</h2>
+    <p>
+      On first use you must affirmatively check a consent box (not pre-checked) before personal data is processed.
+      Each import also shows a disclosure confirming local-only processing.
+    </p>
+
+    <h2>11. Financial data</h2>
+    <p>
+      The extension does not fetch Fiverr earnings or orders APIs.
+      If you import files that contain amounts, those values stay local; export redaction can optionally remove amounts.
+    </p>
+
+    <h2>12. Personal communications</h2>
+    <p>Treated as sensitive. Displayed as plain text. Exports warn that content may be private.</p>
+
+    <h2>13. Attachments</h2>
+    <p>
+      Only metadata from imports may be stored. The extension does not automatically download attachment binaries
+      from Fiverr or elsewhere.
+    </p>
+
+    <h2>14. Third-party sharing</h2>
+    <p>We do not sell or share your imported data with third parties.</p>
+
+    <h2>15. Analytics / telemetry</h2>
+    <p>None from this extension.</p>
+
+    <h2>16. Contact</h2>
+    <p>
+      Use the publisher contact on the Chrome Web Store listing or open an issue on the
+      <a href="https://github.com/enisgjinii/fiverr-conversation-extractor-1.0.3">extension repository</a>.
+    </p>
+
+    <h2>17. Policy updates</h2>
+    <p>
+      Material changes will update this page’s date. If data handling changes materially,
+      the extension will request consent again.
+    </p>
+
+    <p class="meta" style="margin-top:40px">
+      Independent tool. Not affiliated with or endorsed by Fiverr International Ltd.
+      This policy describes product behavior; it is not legal advice.
+    </p>
+  </main>
+</body>
+</html>
