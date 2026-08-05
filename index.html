@@ -36,14 +36,15 @@
 <body>
   <main>
     <h1>Privacy Policy</h1>
-    <p class="meta">Fiverr Conversation Extractor · Version 2.1.0 · Last updated: August 5, 2026</p>
+    <p class="meta">Fiverr Conversation Extractor · Version 2.2.0 · Last updated: August 5, 2026</p>
 
     <div class="card">
       <p>
         This Chrome extension is a <strong>local organization and export tool</strong>.
-        It processes Fiverr-related conversation data <strong>only when you explicitly import it</strong>
-        (paste or file). It does <strong>not</strong> scrape your Fiverr inbox, does not run Live Mode,
-        and does not call Fiverr APIs in the background.
+        It processes Fiverr-related conversation data only when you explicitly import it
+        (paste/file) or approve a one-click capture of message text already visible in the active
+        Fiverr inbox conversation. It does <strong>not</strong> crawl or paginate your inbox,
+        run Live Mode, call Fiverr APIs, or synchronize in the background.
       </p>
       <p>
         Local processing is still treated as user-data handling. Nothing is processed until you choose
@@ -65,9 +66,10 @@
     <ul>
       <li>Paste into the Import screen</li>
       <li>File picker (JSON, Markdown, or text you select)</li>
+      <li>An explicit “Capture visible conversation” action after a confirmation. This reads only message rows already rendered in the active Fiverr inbox page.</li>
       <li>Optional one-time migration of older locally stored data already on your device</li>
     </ul>
-    <p>Visiting fiverr.com does <strong>not</strong> send data into the extension.</p>
+    <p>Visiting fiverr.com does <strong>not</strong> send data into the extension. Capture occurs only after you click the extension action, click Capture, and confirm.</p>
 
     <h2>3. Why it is processed</h2>
     <p>Solely to let you organize, search, and export your own imported archive on this device.</p>
@@ -100,12 +102,14 @@
       <li><strong>storage</strong> — local archive, consent, settings</li>
       <li><strong>downloads</strong> — user-initiated exports only</li>
       <li><strong>sidePanel</strong> — extension UI</li>
+      <li><strong>activeTab</strong> — temporary access to the active tab after you invoke the extension</li>
+      <li><strong>scripting</strong> — runs the packaged visible-text capture function after your explicit click and confirmation</li>
     </ul>
-    <p>The extension does <strong>not</strong> request host access to fiverr.com, cookies, tabs, or scripting.</p>
+    <p>The extension does <strong>not</strong> request persistent host access to fiverr.com, cookies, or broad tabs access. It has no persistent content script.</p>
 
     <h2>9. External network access</h2>
     <p>
-      Extension pages do not contact third-party analytics or APIs.
+      Extension pages and the visible capture function do not contact Fiverr APIs, third-party analytics, or other remote services.
       The packaged extension is designed for <strong>zero remote network destinations</strong> during normal use
       (open, import, view, export).
     </p>
@@ -113,7 +117,7 @@
     <h2>10. User consent</h2>
     <p>
       On first use you must affirmatively check a consent box (not pre-checked) before personal data is processed.
-      Each import also shows a disclosure confirming local-only processing.
+      Each import or visible-page capture also shows a disclosure confirming the exact local processing.
     </p>
 
     <h2>11. Financial data</h2>
